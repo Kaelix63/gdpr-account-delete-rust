@@ -1,0 +1,19 @@
+# gdpr-account-delete-rust
+
+> Async Rust workflow for deleting a SaaS account and revoking its sessions and temporary key.
+
+## What this repository proves
+
+User outcome: A concrete deletion boundary that revokes every session and the account key.
+Use case: tenant account deletion
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: rust
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `https://api.infrai.cc/v1`
+
+Infrai capabilities used: auth.user.create, auth.session.list_for_user, auth.session.revoke, account.keys.create, account.keys.revoke
+Runnable entry points: see README.md
+Verification sources: README.md local verification
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
